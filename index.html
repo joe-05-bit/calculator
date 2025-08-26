@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <script src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 flex justify-center 
+             items-center h-screen">
+    <div class=" rounded-l-lg bg-sky-500/10 box-content size-100 w-100 h-128 shadow-lg shadow-cyan-500/100 p-1...">
+    <h1 class="text-3xl font-bold text-center mb-4 ">Basic Calculator
+    </h1>
+    <input  class=" w-full p-2 mb-4 border border-gray-300 rounded-md focus:outline-none bg-gray-100 text-right" id="result"type="text"placeholder="Enter">
+    <div class="grid grid-cols-4 size-100">  
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-sky-500 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber(7)">7</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-sky-500 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber(8)">8</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-sky-500 text-gray-800 font-bold py-2  px-4 rounded" onclick="displaynumber(9)">9</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-stone-200 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber('*')">x</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-sky-500 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber(4)">4</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-sky-500 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber(5)">5</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-sky-500 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber(6)">6</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-stone-200 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber('-')">-</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-sky-500 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber(1)">1</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-sky-500 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber(2)">2</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-sky-500 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber(3)">3</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-stone-200 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber('+')">+</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-sky-500 text-gray-800 font-bold py-2  px-4 rounded"onclick="clearText()">AC</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-sky-500 text-gray-800 font-bold py-2  px-4 rounded"onclick="displaynumber(0)">0</button>
+    <button type="button"class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-stone-200 text-gray-800 font-bold py-2  px-4 rounded" onclick="displaynumber('/')">/</button>
+    <button type="button"class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-stone-200 text-gray-800 font-bold py-2  px-4 rounded" onclick="calculation()">=</button>
+    <button type="button" class="rounded-l-lg border border-gray-300 dark:border-gray-600 bg-stone-200 text-gray-800 font-bold py-2  px-4 rounded" onclick="lastDigit()">Back</button>
+    </div>
+    </div>         
+</body>
+</html>
